@@ -1,0 +1,26 @@
+:root{--navy:#0F2B3C;--teal:#0F766E;--ink:#1B2733;--muted:#5B6B77;--line:#E2E0D8;--card:#FFFFFF;--ok:#1F8A4C;--warn:#B7791F;--bad:#C0392B;}
+html,body,[class*="css"]{font-family:"Segoe UI","Inter",system-ui,sans-serif;}
+.block-container{padding-top:2rem;max-width:1280px;}
+h1,h2,h3{letter-spacing:-0.01em;color:var(--navy);}
+h1{font-weight:700;font-size:1.9rem;margin-bottom:.2rem;}
+.page-sub{color:var(--muted);margin:-.2rem 0 1.2rem 0;font-size:1rem;}
+section[data-testid="stSidebar"]{background:var(--navy);}
+section[data-testid="stSidebar"] *{color:#E8EEF2 !important;}
+section[data-testid="stSidebar"] a[aria-current="page"]{background:rgba(255,255,255,.12);border-radius:8px;}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;box-shadow:0 1px 2px rgba(15,43,60,.04);transition:box-shadow .2s;}
+.kpi:hover{box-shadow:0 4px 14px rgba(15,43,60,.10);}
+.kpi .label{font-size:.78rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);}
+.kpi .value{font-size:1.8rem;font-weight:700;color:var(--navy);line-height:1.2;}
+.kpi .hint{font-size:.8rem;color:var(--muted);}
+.banner{border-radius:12px;padding:12px 16px;margin:.4rem 0 1rem 0;font-size:.95rem;border:1px solid;}
+.banner.info{background:#EAF4F4;border-color:#BFDCDC;color:#0B4F4A;}
+.banner.warn{background:#FFF4D6;border-color:#F0D58A;color:#6B4A07;}
+.banner.bad{background:#FBE9E7;border-color:#F0B8B0;color:#7A2418;}
+.banner.ok{background:#E8F5EC;border-color:#B7DEC4;color:#17603A;}
+.banner.synthetic{background:repeating-linear-gradient(45deg,#FFF4D6,#FFF4D6 12px,#FFEBB3 12px,#FFEBB3 24px);border-color:#E3B341;color:#5C3D00;font-weight:600;}
+.pill{display:inline-block;padding:2px 10px;border-radius:999px;font-size:.78rem;font-weight:600;}
+.pill.ok{background:#E8F5EC;color:#17603A;}.pill.warn{background:#FFF4D6;color:#6B4A07;}.pill.bad{background:#FBE9E7;color:#7A2418;}.pill.grey{background:#ECEBE6;color:#4A5560;}
+.empty{border:1.5px dashed var(--line);border-radius:14px;padding:28px;text-align:center;color:var(--muted);background:#FBFAF7;}
+.empty h4{margin:0 0 6px 0;color:var(--navy);}
+div[data-testid="stDataFrame"]{border:1px solid var(--line);border-radius:12px;}
+button[kind="primary"]{border-radius:10px;}

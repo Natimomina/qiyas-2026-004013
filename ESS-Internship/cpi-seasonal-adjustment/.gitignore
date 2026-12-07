@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+.ipynb_checkpoints/
+logs/*.log
+data/output/*
+data/validated/*
+data/extracted/*
+*.duckdb
+*.duckdb.wal
+.pytest_cache/
+# Keep raw ESS PDFs out of git by default; remove this line if your supervisor wants them versioned
+data/raw/ess_bulletins/*.pdf
+!data/**/.gitkeep

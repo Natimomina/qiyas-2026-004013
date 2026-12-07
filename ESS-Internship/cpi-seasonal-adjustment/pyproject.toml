@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cpi-sa"
+version = "0.1.0"
+description = "Offline CPI extraction, validation and seasonal-adjustment feasibility system for ESS bulletins"
+requires-python = ">=3.11"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+markers = ["integration: uses the real ESS PDFs in data/raw/ess_bulletins"]

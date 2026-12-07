@@ -1,0 +1,25 @@
+# Internal naming and processing conventions.
+# These are INTERNAL conventions of this project. They are NOT official ESS standards.
+# Edit this file if ESS provides official naming rules.
+
+[naming]
+convention_note = "Internal convention (not an ESS standard)"
+date_format = "%Y-%m"            # reference month key, e.g. 2025-09
+column_case = "snake_case"
+dataset_prefix = "cpi"           # e.g. cpi_observations.csv
+report_prefix = "cpi_report"
+
+[calendar]
+# ESS prints Gregorian month names next to Ethiopian fiscal-year labels (e.g. "September EFY2018").
+# Interpretation used here: the printed month name denotes the Ethiopian month that begins
+# in that Gregorian month (Meskerem = September ... Nehase = August). To be confirmed with ESS.
+month_name_convention = "ethiopian_month_labelled_by_gregorian_name"
+
+[extraction]
+y_tolerance_points = 3.0
+numeric_pattern = '^-?\d+(\.\d+)?$'
+
+[adjustment]
+x13_min_observations = 36        # commonly cited minimum for X-13ARIMA-SEATS; confirm with ESS supervisor
+stl_min_observations = 24        # two full yearly cycles, exploratory only
+recommended_observations = 60    # five years; stable seasonal factors need more history
